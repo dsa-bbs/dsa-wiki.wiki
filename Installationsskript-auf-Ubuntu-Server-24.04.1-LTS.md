@@ -103,7 +103,7 @@ ssh-keyscan github.com >> ~/.ssh/known_hosts
 
 # Website-Dateien bereitstellen
 sudo rm -rf /var/www/html/verwaltung/*
-sudo git clone https://github.com/fieser/dsa-verwaltung.git /var/www/html/verwaltung/
+sudo git clone https://github.com/fieser/dsa-verwaltung.git /var/www/html/verwaltung/ || { echo "Fehler: Repository konnte nicht geklont werden!"; exit 1; }
 
 # Demodaten bereitstellen
 sudo cp /var/www/html/verwaltung/daten_demo/svp_* /var/www/html/verwaltung/daten/
