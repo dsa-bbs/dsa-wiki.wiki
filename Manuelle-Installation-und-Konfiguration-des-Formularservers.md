@@ -9,10 +9,20 @@
 2. Eine Datenbank wird nicht benötigt.
 3. Clonen Sie das Github-Repository <i>dsa-anmeldung</i> in das Webverzeichnis Ihres Servers:
 
+<hr>
+
+> [!IMPORTANT]
+> <b>Das GitHub-Repository ist nicht öffentlich.</b> Deshalb sind vor der Installation zwingend folgende Schritte erforderlich:
+> 1. Registrierung bei GitHub (falls noch kein persönlicher Account vorhanden)
+> 2. Zuordnung dieses Accounts zu diesem GitHub-Projekt durch Dirk Fieser (Kontakt: ``dirk.fieser@bbs1-mainz.de``)
+> 3. Erzeugung eines SSH-Schlüsselpaares und Hinterlegung des öffentlichen Schlüssels in Ihrem GitHub-Account (falls nicht bereits vorhanden und erfolgt)
+
+<hr>
+
 ```
 mkdir /var/www/html/anmeldung
 cd /var/www/html/anmeldung
-git clone https://github.com/fieser/dsa-anmeldung.git
+git clone git@github.com:dsa-bbs/dsa-formular.git
 ```
 
 4. In der Datei <i>config.php</i> können Sie Ihre Schulformen aktivieren und deaktivieren.
