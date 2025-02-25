@@ -4,12 +4,23 @@ Das folgende Installationsskript wird direkt nach der Basisinstallation von Ubun
 3. Vorbereitung der Datenbankverbindung
 4. Einrichten des Webverzeichnisses (Download per Git, Setzen der Dateiberechtigungen)
 
-> [!IMPORTANT]
+> [!INFO]
 > Nach der Installation per Skript muss noch die Datenbankverbindung zum internen Webserver (dsa-verwaltung) und SSL eingerichtet werden:
 > - Auf dem internen Webserver (dsa-verwaltung) muss der Datenbanknutzer remote_temp das Recht erhalten vom Formularserver zuzugreifen.
 > - Auf dem Formularserver (dsa-formular) muss in /var/www/verbinden_temp.php die IP-Adresse des internen Webserbers (dsa-verwaltung) angegeben werden.
 > - Die Wertelisten im Formular werden erst gefüllt sein, wenn der interne Webserver die WL vom edoo.sys DSS geladen hat.
 > - Stellen Sie den Formularserver auf SSL (Port 443) um.
+
+<hr>
+
+> [!IMPORTANT]
+> <b>Das GitHub-Repository ist nicht öffentlich.</b> Deshalb sind vor der Installation zwingend folgende Schritte erforderlich:
+> 1. Registrierung bei GitHub (falls noch kein persönlicher Account vorhanden)
+> 2. Zuordnung dieses Accounts zu diesem GitHub-Projekt durch Dirk Fieser (Kontakt: dirk.fieser@bbs1-mainz.de)
+> 3. Unter https://github.com/settings/tokens Generierung eines Token in Ihrem GitHub-Account (Mit ``admin:public_key`` als einzige erforderliche Berechtigung.)
+> 4. Hinterlegung des Token im nachfolgenden Installationsskript 
+
+<hr>
 
 ### Installationsscript
 Kopieren Sie den Code auf der Linux-Konsole in eine Datei. 
