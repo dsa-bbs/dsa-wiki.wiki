@@ -14,9 +14,9 @@
 <hr>
 
 > [!IMPORTANT]
-> Das GitHub-Repository ist nicht öffentlich. Deshalb sind vor der Installation zwingend folgende Schritte erforderlich:
+> <b>Das GitHub-Repository ist nicht öffentlich.</b> Deshalb sind vor der Installation zwingend folgende Schritte erforderlich:
 > 1. Registrierung bei GitHub (falls noch kein persönlicher Account vorhanden)
-> 2. Zuordnung dieses Accounts zu diesem GitHub-Projekt durch Dirk Fieser (Kontakt: [dirk.fieser@bbs1-mainz.de](dirk.fieser@bbs1-mainz.de))
+> 2. Zuordnung dieses Accounts zu diesem GitHub-Projekt durch Dirk Fieser (Kontakt: ``dirk.fieser@bbs1-mainz.de``)
 > 3. Erzeugung eines SSH-Schlüsselpaares und Hinterlegung des öffentlichen Schlüssels in Ihrem GitHub-Account (falls nicht bereits vorhanden und erfolgt)
 
 <hr>
