@@ -17,7 +17,13 @@ Machen Sie die Datei ausführbar mit `chmod +x <Dateiname>` und starten Sie sie.
 sudo apt update && sudo apt upgrade -y
 
 # Apache, MySQL und PHP installieren
-sudo apt install apache2 mysql-server php libapache2-mod-php php-mysql php-sqlite3 php-ldap unzip imagemagick php-imagick git python3 python3-venv python3-pip vim -y
+sudo apt install apache2 mysql-server php libapache2-mod-php php-mysql php-sqlite3 php-ldap unzip imagemagick php-imagick git python3 python3-venv python3-pip vim curl -y
+
+
+######### BEGINN DER ZU SETZENDEN VARIABLEN #############################################################
+
+# GitHub-Zugangstoken (wird einmalig zur Einrichtung der ssh-Verbindung benötigt und muss das 'admin:public_key' Recht haben.)
+GH_TOKEN="DenVonIhnenAufGitHubGeneriertenToken"
 
 # MySQL konfigurieren
 MYSQL_ROOT_PASSWORD="IhrStarkesPasswort"
@@ -27,7 +33,11 @@ USER_WWW="user_www"
 USER_WWW_PASSWORD="IhrStarkesPasswort"
 USER_REMOTE_TEMP="remote_temp"
 USER_REMOTE_TEMP_PASSWORD="IhrStarkesPasswort"
+
+# IP des Formularservers:
 IP_SERVER_REMOTE="192.168.50.13"
+
+######### ENDE DER ZU SETZENDEN VARIABLEN ##############################################################
 
 # Root-Authentifizierung auf Passwort umstellen
 sudo mysql -u root <<EOF
@@ -48,6 +58,48 @@ GRANT ALL PRIVILEGES ON anmeldung_temp.* TO '$USER_REMOTE'@'$IP_SERVER_REMOTE';
 GRANT ALL PRIVILEGES ON anmeldung_www_2526.* TO '$USER_WWW'@'localhost';
 FLUSH PRIVILEGES;
 EOF
+
+# SSH-Key für GitHub erstellen und hochladen:
+# 1. SSH-Schlüsselpaar generieren (falls nicht vorhanden)
+SSH_KEY="$HOME/.ssh/id_ed25519"
+if [ ! -f "$SSH_KEY" ]; then
+    echo "Erstelle neuen SSH-Schlüssel..."
+    ssh-keygen -t ed25519 -C "github-ssh@$(hostname)" -f "$SSH_KEY" -N ""
+else
+    echo "SSH-Schlüssel existiert bereits."
+fi
+
+# 2. GitHub-Token für API-Zugriff abfragen
+if [ -z "$GH_TOKEN" ]; then
+    echo "Gib dein GitHub-Personal Access Token ein (muss 'admin:public_key' enthalten):"
+    read -s GH_TOKEN
+fi
+
+# 3. Öffentlichen Schlüssel auslesen
+PUB_KEY=$(cat "$SSH_KEY.pub")
+KEY_TITLE="Auto-SSH-Key-$(date +%Y-%m-%d)"
+
+# 4. Öffentlichen Schlüssel in das GitHub-Benutzerkonto hochladen
+echo "Lade öffentlichen Schlüssel hoch..."
+
+RESPONSE=$(curl -s -X POST \
+     -H "Authorization: token $GH_TOKEN" \
+     -H "Accept: application/vnd.github.v3+json" \
+     -d "{\"title\":\"$KEY_TITLE\",\"key\":\"$PUB_KEY\"}" \
+     "https://api.github.com/user/keys")
+
+if echo "$RESPONSE" | grep -q "created_at"; then
+    echo "Schlüssel erfolgreich hochgeladen!"
+else
+    echo "Fehler beim Hochladen des Schlüssels:"
+    echo "$RESPONSE"
+    exit 1
+fi
+
+# 5. GitHub-Host zu known_hosts hinzufügen (um SSH-Warnungen zu vermeiden)
+echo "Füge github.com zu known_hosts hinzu..."
+ssh-keyscan github.com >> ~/.ssh/known_hosts
+
 
 # Website-Dateien bereitstellen
 sudo rm -rf /var/www/html/verwaltung/*
