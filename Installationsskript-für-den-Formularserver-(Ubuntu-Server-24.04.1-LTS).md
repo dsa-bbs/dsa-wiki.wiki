@@ -101,7 +101,7 @@ ssh-keyscan github.com >> ~/.ssh/known_hosts
 
 # Website-Dateien bereitstellen
 sudo rm -rf /var/www/html//*
-sudo git clone git@github.com:dsa-bbs/dsa-formular.git /var/www/html/anmeldung/
+sudo git clone git@github.com:dsa-bbs/dsa-formular.git /var/www/html/anmeldung/ || { echo "Fehler: Repository konnte nicht geklont werden!"; exit 1; }
 
 # Demodaten bereitstellen
 sudo cp /var/www/html/anmeldung/daten_demo/svp_* /var/www/html/anmeldung/daten/
