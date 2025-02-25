@@ -9,6 +9,11 @@
 
 1. Installieren und konfigurieren Sie einen Webserver (Apache, PHP und MySQL)
 2. Installieren Sie optional das Tool <i>phpMyAdmin</i>, das die Verwaltung der Datenbank deutlich erleichtert.
+
+<div style="background-color:#e6f7ff; border-left: 5px solid #3399ff; padding: 10px; margin: 10px 0;">
+<b>Hinweis:</b> Dies ist eine Textbox mit hellblauem Hintergrund.
+</div>
+
 3. Clonen Sie das Github-Repository <i>dsa-verwaltung</i> in das Webverzeichnis Ihres Servers:
 
 ```
