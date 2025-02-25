@@ -4,7 +4,7 @@ Das folgende Installationsskript wird direkt nach der Basisinstallation von Ubun
 3. Vorbereitung der Datenbankverbindung
 4. Einrichten des Webverzeichnisses (Download per Git, Setzen der Dateiberechtigungen)
 
-> [!INFO]
+> [!NOTE]
 > Nach der Installation per Skript muss noch die Datenbankverbindung zum internen Webserver (dsa-verwaltung) und SSL eingerichtet werden:
 > - Auf dem internen Webserver (dsa-verwaltung) muss der Datenbanknutzer remote_temp das Recht erhalten vom Formularserver zuzugreifen.
 > - Auf dem Formularserver (dsa-formular) muss in /var/www/verbinden_temp.php die IP-Adresse des internen Webserbers (dsa-verwaltung) angegeben werden.
