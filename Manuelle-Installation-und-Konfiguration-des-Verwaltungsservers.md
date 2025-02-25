@@ -27,7 +27,7 @@
 ```
 mkdir /var/www/html/verwaltung
 cd /var/www/html/verwaltung
-git clone https://github.com/fieser/dsa-verwaltung.git
+git clone git@github.com:dsa-bbs/dsa-verwaltung.git
 ```
 
 4. Laden Sie sich die Datenbankdateien <i>``./db/migrations/db_structure_verwaltung_www.sql``</i> und <i>``./db/migrations/db_structure_verwaltung_temp.sql``</i> herunter und importieren Sie sie in zwei separate MySQL-Datenbanken <i>anmeldung_www_2425</i>
