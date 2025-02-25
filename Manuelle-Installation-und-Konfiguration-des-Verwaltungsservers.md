@@ -10,6 +10,8 @@
 1. Installieren und konfigurieren Sie einen Webserver (Apache, PHP und MySQL)
 2. Installieren Sie optional das Tool <i>phpMyAdmin</i>, das die Verwaltung der Datenbank deutlich erleichtert.
 
+<hr>
+
 > [!IMPORTANT]
 > Das GitHub-Repository ist nicht öffentlich. Deshalb sind vor der Installation zwingend folgende Schritte erforderlich:
 > 1. Registrierung bei GitHub (falls noch kein persönlicher Account vorhanden)
