@@ -6,6 +6,17 @@ Das folgende Installationsskript wird direkt nach der Basisinstallation von Ubun
 5. Erstellung des SSH-Schlüsselpaars für GitHub und Upload des public-key in Ihren GitHub-Account
 6. Einrichten des Webverzeichnisses (Download per Git, Setzen der Dateiberechtigungen)
 
+<hr>
+
+> [!IMPORTANT]
+> <b>Das GitHub-Repository ist nicht öffentlich.</b> Deshalb sind vor der Installation zwingend folgende Schritte erforderlich:
+> 1. Registrierung bei GitHub (falls noch kein persönlicher Account vorhanden)
+> 2. Zuordnung dieses Accounts zu diesem GitHub-Projekt durch Dirk Fieser (Kontakt: ``dirk.fieser@bbs1-mainz.de``)
+> 3. Generierung eines Token in Ihrem GitHub-Account (Mit ``admin:public_key`` als einzige erforderliche Berechtigung.)
+> 4. Hinterlegung des Token im nachfolgenden Installationsskript 
+
+<hr>
+
 ### Installationsscript
 Kopieren Sie den Code auf der Linux-Konsole in eine Datei. 
 Passen Sie die drei Passwörter _IhrStarkesPasswort_ in den ersten Zeilen des Skriptes an oder nach der Installation an. 
