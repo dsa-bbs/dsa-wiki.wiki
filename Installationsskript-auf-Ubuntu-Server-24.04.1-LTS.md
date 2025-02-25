@@ -11,7 +11,7 @@ Das folgende Installationsskript wird direkt nach der Basisinstallation von Ubun
 > [!IMPORTANT]
 > <b>Das GitHub-Repository ist nicht öffentlich.</b> Deshalb sind vor der Installation zwingend folgende Schritte erforderlich:
 > 1. Registrierung bei GitHub (falls noch kein persönlicher Account vorhanden)
-> 2. Zuordnung dieses Accounts zu diesem GitHub-Projekt durch Dirk Fieser (Kontakt: ``dirk.fieser@bbs1-mainz.de``)
+> 2. Zuordnung dieses Accounts zu diesem GitHub-Projekt durch Dirk Fieser (Kontakt: dirk.fieser@bbs1-mainz.de)
 > 3. Unter https://github.com/settings/tokens Generierung eines Token in Ihrem GitHub-Account (Mit ``admin:public_key`` als einzige erforderliche Berechtigung.)
 > 4. Hinterlegung des Token im nachfolgenden Installationsskript 
 
