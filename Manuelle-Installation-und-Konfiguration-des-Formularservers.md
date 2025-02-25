@@ -3,7 +3,7 @@
 <p>Den externen Formularserver können sich auch mehrere Schulen oder alle Schulen eines Trägers teilen. Wir nutzen unseren Server gemeinsam mit der BBS2-Mainz.</p>
 
 > [!TIP]
-> [Installationsskript für den Formularserver auf Ubuntu 24.04.1 LTS](https://github.com/fieser/dsa-verwaltung/wiki/Installationsskript-f%C3%BCr-den-Formularserver-%28Ubuntu-Server-24.04.1-LTS%29)<br>(Dieses Installationsskript erledigt die folgenden Schritte 1 bis 3 in wenigen Sekunden) 
+> [Installationsskript für den Formularserver auf Ubuntu 24.04.1 LTS](https://github.com/fieser/dsa-verwaltung/wiki/Installationsskript-f%C3%BCr-den-Formularserver-%28Ubuntu-Server-24.04.1-LTS%29)<br>(Dieses Installationsskript erledigt die folgenden Schritte 1 bis 3 in wenigen Minuten) 
 	
 1. Installieren und konfigurieren Sie auch hier einen Webserver (Apache mit PHP).
 2. Eine Datenbank wird nicht benötigt.
