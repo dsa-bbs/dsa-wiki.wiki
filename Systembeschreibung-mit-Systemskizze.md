@@ -11,7 +11,7 @@
 	<ul>
 	<li>Bereitstellung des Formulars</li>
 	<li>Liest und beschreibt Datenbank des internen Servers</li>
-        <li>Diesen Server könnten sich auch mehrere Schulen teilen <small>(wird z.B. so in Mainz betrieben)</small></li>
+        <li>Diesen Server könnten sich auch mehrere Schulen teilen _(wird z.B. so in Mainz betrieben)_</li>
 	</ul>
 
 <li><b>Interner Webserver</b> (Apache/MySQL/PHP) für Sekretariatszugriff</li>
