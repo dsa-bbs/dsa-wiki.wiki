@@ -3,7 +3,8 @@ Das folgende Installationsskript wird direkt nach der Basisinstallation von Ubun
 2. Installation aller erforderlichen Pakete (u.a. Apache, PHP, Mysql, Git)
 3. MySQL sichern und konfigurieren
 4. MySQL-Datenbanken und -Benutzer erstellen
-5. Einrichten des Webverzeichnisses (Download per Git, Setzen der Dateiberechtigungen)
+5. Erstellung des SSH-Schlüsselpaars für GitHub und Upload des public-key in Ihren GitHub-Account
+6. Einrichten des Webverzeichnisses (Download per Git, Setzen der Dateiberechtigungen)
 
 ### Installationsscript
 Kopieren Sie den Code auf der Linux-Konsole in eine Datei. 
