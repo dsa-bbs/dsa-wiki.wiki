@@ -135,6 +135,11 @@ sudo sed -i "s/root/$USER_WWW/g" /var/www/verbinden_www.php
 sudo sed -i "s/root/$USER_TEMP/g" /var/www/verbinden_temp.php
 sudo sed -i "s/\$ldap_aktiviert = 1/\$ldap_aktiviert = 0/g" /var/www/html/verwaltung/config.php
 
+sudo sed -i "s/local_temp/$USER_TEMP/g" /var/www/db_pw.php
+sudo sed -i "s/GEHEIM1/$USER_TEMP_PASSWORD/g" /var/www/db_pw.php
+sudo sed -i "s/user_www/$USER_WWW/g" /var/www/db_pw.php
+sudo sed -i "s/GEHEIM2/$USER_WWW_PASSWORD/g" /var/www/db_pw.php
+
 # MySQL-Konfiguration anpassen:
 sudo sed -i "s/bind-address\s*=\s*127\.0\.0\.1/bind-address = 0.0.0.0/g" /etc/mysql/mysql.conf.d/mysqld.cnf
 
