@@ -118,7 +118,13 @@ sudo rm -rf /var/www/html/verwaltung/*
 sudo git clone git@github.com:dsa-bbs/dsa-verwaltung.git /var/www/html/verwaltung/ || { echo "Fehler: Repository konnte nicht geklont werden!"; exit 1; }
 
 # Demodaten bereitstellen
-sudo cp /var/www/html/verwaltung/daten_demo/svp_* /var/www/html/verwaltung/daten/
+sudo mkdir /var/www/csv-import
+sudo cp /var/www/html/verwaltung/daten_demo/svp_* /var/www/csv-import/
+
+sudo chown www-data:www-data /var/www/csv-import
+sudo chown www-data:www-data /var/www/csv-import/*
+sudo chmod 775 /var/www/csv-import
+sudo chmod 775 /var/www/csv-import/*
 
 sudo chown -R www-data:www-data /var/www/html/verwaltung/
 sudo chmod -R 775 /var/www/html/verwaltung/
