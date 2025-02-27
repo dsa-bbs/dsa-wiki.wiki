@@ -1,4 +1,6 @@
+![DSA7](https://github.com/user-attachments/assets/0708805f-6ec6-4116-86d9-89eae1027ba7)
 # WIKI zur Digitalen Schüleranmeldung
+
 ## Funktionsumfang
 [[Funktionsbeschreibung|Funktionen]]
 
@@ -22,5 +24,6 @@
 [[Automatische Installation per Installationsskript für den Verwaltungsserver (EMPFOHLEN)|Installationsskript auf Ubuntu Server 24.04.1 LTS]]
 
 [[Ex- und Import der edoo.sys-Daten]]
+
 
 
