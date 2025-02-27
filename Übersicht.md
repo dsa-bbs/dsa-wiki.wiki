@@ -1,12 +1,9 @@
-# WIKI zur Digitalen Schüleranmeldung
 ![DSA7](https://github.com/user-attachments/assets/0708805f-6ec6-4116-86d9-89eae1027ba7)
+# WIKI zur Digitalen Schüleranmeldung
 ## Funktionsumfang
 [[Funktionsbeschreibung|Funktionen]]
 
 [[Screenshots|Funktionen und Screenshots]]
-
-
-
 
 ## Systemübersicht
 [[Systembeschreibung mit Systemskizze|Systembeschreibung mit Systemskizze]]
