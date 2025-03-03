@@ -36,7 +36,7 @@ Machen Sie die Datei ausführbar mit `chmod +x <Dateiname>` und starten Sie sie.
 sudo apt update && sudo apt upgrade -y
 
 # Apache, MySQL und PHP installieren
-sudo apt install apache2 mysql-server php php-mysql libapache2-mod-php composer unzip wget git -y
+sudo apt install apache2 mysql-server php php-mysql libapache2-mod-php composer unzip wget vim curl git -y
 
 
 ######### BEGINN DER ZU SETZENDEN VARIABLEN #############################################################
