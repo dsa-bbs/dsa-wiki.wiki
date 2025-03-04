@@ -5,7 +5,7 @@
 > [!TIP]
 > [Installationsskript für den Formularserver auf Ubuntu 24.04.1 LTS](https://github.com/fieser/dsa-verwaltung/wiki/Installationsskript-f%C3%BCr-den-Formularserver-%28Ubuntu-Server-24.04.1-LTS%29)<br>(Dieses Installationsskript erledigt die folgenden Schritte 1 bis 3 in wenigen Minuten) 
 
-Installieren Sie zunächst den internen Webserver <i>dsa-verwaltung</i>!
+Installieren Sie zunächst den internen Webserver <i>[dsa-verwaltung](https://github.com/dsa-bbs/dsa-wiki/wiki)</i>!
 1. Installieren und konfigurieren Sie auch hier einen Webserver (Apache mit PHP).
 2. Eine Datenbank wird nicht benötigt.
 3. Clonen Sie das Github-Repository <i>dsa-anmeldung</i> in das Webverzeichnis Ihres Servers:
