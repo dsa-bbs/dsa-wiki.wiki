@@ -1,4 +1,3 @@
-![DSA10](https://github.com/user-attachments/assets/56bc4aaa-1e10-404b-9e03-26367003eb96)
 ![DSA11a](https://github.com/user-attachments/assets/933c8c69-f0ee-4e66-b8c8-b5822e8fa5b3)
 # WIKI zur Digitalen Schüleranmeldung
 ## Funktionsumfang
