@@ -14,6 +14,7 @@ Kolleginnen und Kollegen mit grundlegenden Programmierkenntnissen, die Lust zur 
 Dirk Fieser
 <br><i>BBS1-Mainz</i>
 
+
 ## Funktionsumfang
 [[Funktionsbeschreibung|Funktionen]]
 
