@@ -1,5 +1,9 @@
 ![DSA11a](https://github.com/user-attachments/assets/933c8c69-f0ee-4e66-b8c8-b5822e8fa5b3)
 # WIKI zur Digitalen Schüleranmeldung
+
+Die_ Digitale Schüleranmeldung_ (DSA) ist ein WebTool zur Verwaltung digitaler Schüleranmeldungen an BBSn mit edoo.sys RLP.
+Das Projekt läuft als open source unter der [GPL-3.0 license](https://github.com/dsa-bbs/dsa-verwaltung?tab=GPL-3.0-1-ov-file#).
+
 ## Funktionsumfang
 [[Funktionsbeschreibung|Funktionen]]
 
