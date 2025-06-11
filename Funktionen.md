@@ -36,9 +36,6 @@
 		<br>Außerdem verhindert die Import-Schnittstelle von edoo.sys den Import doppelter SuS.</li>
 	<li>Die Bewerber werden den in edoo.sys angelegten Bewerbungszielen zugeordnet.<br>
 		Aus diesen gerneriert sich auch automatisch die Auswahlliste im Anmeldeformular.</li>
-	<li>Leider können über die für edoo.sys vorgegebene Excel-Datei nicht alle Daten importiert werden.<br>
-		Alle Daten betreffend des Ausbildungsverhältnisses müssen händisch ergänzt werden.<br>
-		Dabei unterstützt und überprfüft aber die Funkton <i>ToDo-Liste</i></li>
 	</ul>
 
 </ul>
