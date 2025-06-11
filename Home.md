@@ -6,7 +6,8 @@ Das Projekt läuft als open source unter der [GPL-3.0 license](https://github.co
 Dieses Tool kann kostenlos von genutzt und beliebig angepasst werden.
 Die Mainzer Schulen BBS1, BBS2 und BBS3 nutzen die DSA auf einem gemeinsamen Formularserver und jeweils einem Server im Verwaltungsnetzt jeder Schule.
 
-Besondere Stärke dieses Tools ist die ständige Interaktion mit edoo.sys RLP. 
+Besondere Stärke dieses Tools ist die ständige Interaktion mit <i>edoo.sys</i> RLP.
+Bewerberdaten werden nicht nur importiert, sondern auch kontinuierlich abgeglichen.
 
 Kolleginnen und Kollegen mit grundlegenden Programmierkenntnissen, die Lust zur Mitarbeit an dem Projekt haben, sind sehr willkommen!
 
