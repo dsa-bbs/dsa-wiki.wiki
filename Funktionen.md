@@ -1,3 +1,7 @@
+Die_ Digitale Schüleranmeldung_ (DSA) ist ein WebTool zur Verwaltung digitaler Schüleranmeldungen an BBSn mit edoo.sys RLP.
+Das Projekt läuft als open source unter der [GPL-3.0 license](https://github.com/dsa-bbs/dsa-verwaltung?tab=GPL-3.0-1-ov-file#).
+
+
 ### Anmeldeformular
 
 <ul>
