@@ -25,6 +25,7 @@
 <li>Automatische Anpassung des Anmeldestatus</li>
 
 <li>Automatische Verlinkung von Anmeldungen an mehreren Schulformen</li>
+<li>Kennzeichnung von Parallelanmeldungen an Nachbarschulen, wenn diese einen gemeinsamen Formularserver nutzen.</li>
 <li>Registrierung fehlender Anmeldeunterlagen</li>
 <li>Notizmöglichkeit für jede eingegangene Anmeldung</li>
 <li>Einfache Kontaktaufnahem per E-Mail</li>
