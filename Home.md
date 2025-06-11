@@ -11,7 +11,7 @@ Besondere Stärke dieses Tools ist die ständige Interaktion mit edoo.sys RLP.
 Kolleginnen und Kollegen mit grundlegenden Programmierkenntnissen, die Lust zur Mitarbeit an dem Projekt haben, sind sehr willkommen!
 
 Dirk Fieser
-<p><i>BBS1-Mainz</i>
+<br><i>BBS1-Mainz</i>
 
 ## Funktionsumfang
 [[Funktionsbeschreibung|Funktionen]]
