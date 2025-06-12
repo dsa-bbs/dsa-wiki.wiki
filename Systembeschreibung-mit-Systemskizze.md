@@ -23,6 +23,4 @@
 
 </ul>
 
-![systemskizze](https://github.com/user-attachments/assets/7dd94a88-8aa2-4066-8c28-7fc9a35485b2)
-
 ![392540050-7dd94a88-8aa2-4066-8c28-7fc9a35485b2](https://github.com/user-attachments/assets/36f9ed3e-2bc4-40b5-8a11-72db6ddaad72)
