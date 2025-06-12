@@ -1,5 +1,5 @@
 ## Liste Anmeldungen
-![26-11-_2024_20-12-53](https://github.com/user-attachments/assets/66768a6d-16ee-4bc9-be6e-825810cbe5ff)
+![390113710-66768a6d-16ee-4bc9-be6e-825810cbe5ff](https://github.com/user-attachments/assets/44ed1b5f-aed5-42a5-8b83-b8dffea7f9b1)
 ## Registerkarten Datensatz
 ![26-11-_2024_20-18-52](https://github.com/user-attachments/assets/608d8897-6108-45da-8ec5-ecb4230c8317)
 ![26-11-_2024_20-26-27](https://github.com/user-attachments/assets/a26bcfba-4791-45da-b6c8-ee8c428eefe4)
