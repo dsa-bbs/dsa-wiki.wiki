@@ -60,14 +60,14 @@ EOF
 # MySQL-Datenbanken und -Benutzer erstellen
 sudo mysql -u root -p$MYSQL_ROOT_PASSWORD <<EOF
 CREATE DATABASE anmeldung_temp;
-CREATE DATABASE anmeldung_www_2526;
+CREATE DATABASE anmeldung_www_2627;
 CREATE USER '$USER_TEMP'@'localhost' IDENTIFIED BY '$USER_TEMP_PASSWORD';
 CREATE USER '$USER_WWW'@'localhost' IDENTIFIED BY '$USER_WWW_PASSWORD';
 CREATE USER '$USER_REMOTE'@'$IP_SERVER_REMOTE' IDENTIFIED BY '$USER_REMOTE_TEMP_PASSWORD';
 
 GRANT ALL PRIVILEGES ON anmeldung_temp.* TO '$USER_TEMP'@'localhost';
 GRANT ALL PRIVILEGES ON anmeldung_temp.* TO '$USER_REMOTE'@'$IP_SERVER_REMOTE';
-GRANT ALL PRIVILEGES ON anmeldung_www_2526.* TO '$USER_WWW'@'localhost';
+GRANT ALL PRIVILEGES ON anmeldung_www_2627.* TO '$USER_WWW'@'localhost';
 FLUSH PRIVILEGES;
 EOF
 
@@ -158,7 +158,7 @@ else
 fi
 
 if [ -f "/var/www/html/verwaltung/db/migrations/db_structure_verwaltung_www.sql" ]; then
-    sudo mysql -u root -p$MYSQL_ROOT_PASSWORD anmeldung_www_2526 < /var/www/html/verwaltung/db/migrations/db_structure_verwaltung_www.sql
+    sudo mysql -u root -p$MYSQL_ROOT_PASSWORD anmeldung_www_2627 < /var/www/html/verwaltung/db/migrations/db_structure_verwaltung_www.sql
 else
     echo "SQL-Datei für anmeldung_www_2526 nicht gefunden. Überspringe Import."
 fi
