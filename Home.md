@@ -28,7 +28,7 @@ Dirk Fieser
 ## Installation
 
 ### Teil 1: Verwaltungsserver (dsa-verwaltung)
-[[Manuelle Installation und Konfiguration des Verwaltungsservers]]
+<!-- [[Manuelle Installation und Konfiguration des Verwaltungsservers]] -->
 
 [[Automatische Installation per Installationsskript für den Verwaltungsserver (EMPFOHLEN)|Installationsskript auf Ubuntu Server 24.04.1 LTS]]
 
